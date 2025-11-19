@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>getinvolved</title>
+    <link rel="stylesheet" href="css_assets/mystyle.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+
+</head>
+<script src="js/main.js"></script>
+
+<body>
+    
+    <h1>Nature Consrvation Orgarnisation</h1>
+    <nav>
+        <a href="volunteer.html">Volunteer</a>
+    </nav>
+    <nav> 
+        <ul> <!--navigation links from page to page -->
+          
+            <li style="display: inline-block;"><a href="index.html">Home</a></li>
+            <li style="display: inline-block;"><a href="about.html">About</a></li>
+            <li style="display: inline-block;"><a href="contact.html">Contact</a></li>
+            <li style="display: inline-block;"><a href="news.html">News</a></li>
+            <li style="display: inline-block;"><a href="initiative.html">inititive</a></li>
+            <li style="display: inline-block;"><a href="getinvolved.html">Get Involved</a></li>
+             <li style="display: inline-block;"><a href="volunteer.html">volunteer</a></li>
+        </ul>
+    </nav>
+    <h1>Sign Our Petition</h1>
+<p>
+  Help us protect wildlife and preserve nature for future generations.  
+  By signing this petition, you are taking a stand against poaching, deforestation, and pollution.  
+</p>
+
+<!-- Petition Form -->
+<form action="thankyou.html" method="post">
+  <label for="name">Full Name:</label><br>
+  <input type="text" id="name" name="name" required><br><br>
+
+  <label for="email">Email Address:</label><br>
+  <input type="email" id="email" name="email" required><br><br>
+
+  <label for="location">Location:</label><br>
+  <input type="text" id="location" name="location"><br><br>
+
+  <label>
+    <input type="checkbox" name="updates" value="yes">
+    I want to receive updates from the Natural Conservation Organization
+  </label><br><br>
+
+<button onclick="confirmAction('Petition signed successfully! 📝')">
+    Sign Petition
+</button>
+<script>
+    function confirmAction(message) {
+        alert(message);
+    }
+</script>
+
+</form>
+
+<hr>
+
+<!-- Supporters Section -->
+<h2>Recent Supporters</h2>
+<ul>
+  <li>Meikkie - Johannesburg</li>
+  <li>Wallet - Cape Town</li>
+  <li>John Maputla - Durban</li>
+</ul>
+
+ <div class="btndonate">
+         <nav>
+        <a href="donate.html">Donate</a>
+    </nav>
+        </div>
+
+<footer>
+        <P>&copy; All rights Reserved </P>
+        <p><a href="contact.html">contact us
+        </a></p>
+    </footer>
+    <!-- MODAL -->
+<div class="modal" id="infoModal">
+  <div class="modal-content">
+    <h2>Thank You!</h2>
+    <p>Your information has been received successfully.</p>
+    <button class="close-modal">Close</button>
+  </div>
+</div>
+
+</body>
+</html>

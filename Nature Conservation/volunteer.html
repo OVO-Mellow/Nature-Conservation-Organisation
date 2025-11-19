@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Volunteer</title>
+ <link rel="stylesheet" href="css_assets/mystyle.css">
+ <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+
+</head>
+<script src="js/main.js"></script>
+
+<body>
+    <nav> <!--navigation from volunteer page to Get invonved-->
+        <a href="getinvolved.html">Back</a>
+    </nav>
+    <h1>Join Us as a Volunteer</h1>
+<p>
+  Be part of the change! By volunteering with the Natural Conservation Organization,  
+  you will help us fight against poaching, deforestation, and pollution, while  
+  protecting wildlife for future generations.
+</p>
+
+<!-- Sign-Up Form -->
+<form action="thankyou.html" method="post">
+  <label for="name">Full Name:</label><br>
+  <input type="text" id="name" name="name" required><br><br>
+
+  <label for="email">Email Address:</label><br>
+  <input type="email" id="email" name="email" required><br><br>
+
+  <label for="phone">Phone Number:</label><br>
+  <input type="tel" id="phone" name="phone"><br><br>
+
+  <label for="availability">Availability:</label><br>
+  <select id="availability" name="availability" required>
+    <option value="">-- Select Availability --</option>
+    <option value="weekends">Weekends</option>
+    <option value="weekdays">Weekdays</option>
+    <option value="holidays">Holidays</option>
+    <option value="flexible">Flexible</option>
+  </select><br><br>
+
+  <label for="skills">Skills / Interests:</label><br>
+  <textarea id="skills" name="skills" rows="4" cols="40" placeholder="Tell us about your skills or interests..."></textarea><br><br>
+
+  <button onclick="confirmAction('You are now registered as a volunteer 🙌')">
+    Sign Up as Volunteer
+</button>
+<!--java script to confirm button click-->
+<script>
+    function confirmAction(message) {
+        alert(message);
+    }
+</script>
+</form>
+
+<hr>
+
+<!-- Info Section -->
+<h2>Volunteer so tht you can...</h2>
+<ul>
+  <li>Help protect endangered species.</li>
+  <li>Participate in tree planting and clean-up campaigns.</li>
+  <li>Gain valuable experience in conservation work.</li>
+  <li>Be part of a community that cares about the environment.</li>
+</ul>
+
+ <div class="btndonate">
+         <nav>
+        <a href="donate.html">Donate</a>
+    </nav>
+        </div>
+
+<footer>
+        <P>&copy; All rights Reserved </P>
+        <p><a href="contact.html">contact us
+        </a></p>
+    </footer>
+    <!-- MODAL -->
+<div class="modal" id="infoModal">
+  <div class="modal-content">
+    <h2>Thank You!</h2>
+    <p>Your information has been received successfully.</p>
+    <button class="close-modal">Close</button>
+  </div>
+</div>
+
+</body>
+</html>

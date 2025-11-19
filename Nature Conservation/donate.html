@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <link rel="stylesheet" href="css_assets/mystyle.css">
+   <link href="https://fonts.googleapis.com/css2?family=Merriweather&family=Montserrat:wght@600&display=swap" rel="stylesheet">
+
+</head>
+<script src="js/main.js"></script>
+
+<body>
+    <h1>Nature Consrvation Orgarnisation</h1>
+    <h2>Donate and Make a difference</h2>
+    <nav> 
+        <ul><!--navigation links from page to page -->
+            
+            <li style="display: inline-block;"><a href="index.html">Home</a></li>
+            <li style="display: inline-block;"><a href="about.html">About</a></li>
+            <li style="display: inline-block;"><a href="contact.html">Contact</a></li>
+            <li style="display: inline-block;"><a href="news.html">News</a></li>
+            <li style="display: inline-block;"><a href="initiative.html">inititive</a></li>
+            <li style="display: inline-block;"><a href="getinvolved.html">Get Involved</a></li>
+             <li style="display: inline-block;"><a href="volunteer.html">volunteer</a></li>
+        </ul>
+    </nav>
+    <h1>Nature Conservation Organization</h1>
+    <p>Support our mission to save the wildlife </p>
+
+    <!--this creates places where the user can input the details to their donations-->
+    <form action="#" method="post">
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+      
+        <label for="email">Email Address:</label>
+        <input type="email" id="email" name="email" required><br><br>
+      
+        <label for="amount">Donation Amount:</label>
+        <input type="number" id="amount" name="amount" required><br><br>
+    
+        <label for="message">Message (Optional):</label><br>
+        <textarea id="message" name="message" rows="4" cols="30"></textarea><br><br>
+      
+       <button onclick="confirmAction('Thanks for donating! Your support means a lot ❤️')">
+    Donate
+</button>
+<script>
+    function confirmAction(message) {
+        alert(message);
+    }
+</script>
+      </form>
+
+      
+      <footer>
+        <P>&copy; All rights Reserved </P>
+        <p><a href="contact.html">contact us
+        </a></p>
+    </footer>
+    <!-- MODAL -->
+<div class="modal" id="infoModal">
+  <div class="modal-content">
+    <h2>Thank You!</h2>
+    <p>Your information has been received successfully.</p>
+    <button class="close-modal">Close</button>
+  </div>
+</div>
+
+</body>
+</html>
